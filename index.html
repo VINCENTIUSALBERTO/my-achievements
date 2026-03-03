@@ -168,7 +168,7 @@
   ═══════════════════════════════════════════════════ -->
   <section id="beranda" class="relative w-full h-screen flex items-center justify-center overflow-hidden">
     <!-- Video Background -->
-    <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+    <video autoplay muted loop playsinline preload="metadata" class="absolute inset-0 w-full h-full object-cover">
       <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
     </video>
     <div class="video-overlay absolute inset-0"></div>
@@ -211,7 +211,7 @@
             class="absolute inset-0 w-full h-full rounded-lg"
             src="https://www.youtube.com/embed/dQw4w9WgXcQ"
             title="Video Kampanye Literasi"
-            frameborder="0"
+            style="border:0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowfullscreen
           ></iframe>
@@ -501,7 +501,7 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
     );
     revealEls.forEach((el) => revealObserver.observe(el));
 
