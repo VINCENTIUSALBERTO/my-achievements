@@ -76,7 +76,7 @@
       transform: translateY(0);
     }
 
-    /* ── Parallax ────────────────────────────────── */
+    /* ── Parallax — REPLACE: swap URL with actual school activity photos ── */
     .parallax-bg {
       background-image: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=1920&q=80');
       background-attachment: fixed;
@@ -92,8 +92,7 @@
       opacity: 0;
       transform: scale(.85);
       pointer-events: none;
-      position: absolute;
-      width: 0; height: 0; overflow: hidden;
+      display: none;
     }
     .filter-btn.active {
       background: rgba(255,255,255,.15);
@@ -167,7 +166,7 @@
        1. HERO SECTION
   ═══════════════════════════════════════════════════ -->
   <section id="beranda" class="relative w-full h-screen flex items-center justify-center overflow-hidden">
-    <!-- Video Background -->
+    <!-- Video Background — REPLACE: swap src with actual school recap video (2-4 min) -->
     <video autoplay muted loop playsinline preload="metadata" class="absolute inset-0 w-full h-full object-cover">
       <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
     </video>
@@ -207,6 +206,7 @@
       <!-- Literacy Video -->
       <div class="reveal glass p-3" style="animation-delay:.2s">
         <div class="relative w-full" style="padding-bottom:56.25%">
+          <!-- REPLACE: swap src with actual Kampanye Literasi video URL -->
           <iframe
             class="absolute inset-0 w-full h-full rounded-lg"
             src="https://www.youtube.com/embed/dQw4w9WgXcQ"
@@ -501,7 +501,7 @@
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' } /* trigger 40px before element enters viewport */
     );
     revealEls.forEach((el) => revealObserver.observe(el));
 
